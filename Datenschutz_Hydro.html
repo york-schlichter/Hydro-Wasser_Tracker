@@ -243,15 +243,36 @@
     </section>
   </div>
 
+    <!-- Support DE -->
+    <div class="lang active" id="support-de" style="margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border);">
+      <h2 style="color:var(--accent); font-size:1.3rem; margin-bottom:1rem;">Support</h2>
+      <div class="summary-box">
+        Bei Fragen, Problemen oder Feedback zur App melde dich einfach per E-Mail — ich helfe gerne.
+      </div>
+      <p>📬 <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">Ich antworte in der Regel innerhalb weniger Tage. Bitte beschreibe dein Gerät (iPhone-Modell, iOS-Version) und das Problem so genau wie möglich.</p>
+    </div>
+
+    <!-- Support EN -->
+    <div class="lang" id="support-en" style="margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border);">
+      <h2 style="color:var(--accent); font-size:1.3rem; margin-bottom:1rem;">Support</h2>
+      <div class="summary-box">
+        For questions, issues or feedback about the app, just reach out by email — happy to help.
+      </div>
+      <p>📬 <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">I usually respond within a few days. Please include your device model, iOS version, and a description of the issue.</p>
+    </div>
+
 </main>
 
-<footer>Hydro · com.york.hydro · © 2026 York Schlichter</footer>
+<footer>Hydro – Wasser Tracker · com.app.hydro.york · © 2026 York Schlichter</footer>
 
 <script>
   function setLang(lang, btn) {
     document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
     document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
     document.getElementById('lang-' + lang).classList.add('active');
+    document.getElementById('support-' + lang).classList.add('active');
     btn.classList.add('active');
     document.documentElement.lang = lang;
   }
