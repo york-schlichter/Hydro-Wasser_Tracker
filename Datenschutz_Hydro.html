@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydro – Datenschutzerklärung / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b121f;
+      --surface: #131d2e;
+      --border: #1e2d42;
+      --text: #e8f4ff;
+      --muted: #7a9bb8;
+      --accent: #5dd5ff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: linear-gradient(135deg, #0b121f 0%, #0d1e35 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+    }
+    .logo {
+      font-size: 2.8rem;
+      margin-bottom: 0.4rem;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.3rem;
+    }
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1.2rem;
+    }
+    .lang-switch button {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-switch button.active,
+    .lang-switch button:hover {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .lang { display: none; }
+    .lang.active { display: block; }
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+    }
+    .summary-box strong { color: var(--accent); }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 0.8rem; color: #c8dff0; }
+    ul {
+      padding-left: 1.3rem;
+      margin-bottom: 0.8rem;
+    }
+    li { margin-bottom: 0.4rem; color: #c8dff0; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">💧</div>
+  <h1>Hydro</h1>
+  <p>Datenschutzerklärung · Privacy Policy</p>
+  <div class="lang-switch">
+    <button class="active" onclick="setLang('de', this)">Deutsch</button>
+    <button onclick="setLang('en', this)">English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- DEUTSCH -->
+  <div class="lang active" id="lang-de">
+    <p class="meta">Stand: Juni 2026 · Verantwortlich: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+
+    <div class="summary-box">
+      Hydro speichert alle deine Daten <strong>ausschließlich lokal auf deinem Gerät</strong>. Es gibt <strong>keinen Server</strong>, kein Nutzerkonto und keine Übertragung deiner Trink-, Gesundheits- oder Standortdaten an uns oder an Dritte. Wir sammeln <strong>nichts</strong>.
+    </div>
+
+    <section>
+      <h2>1. Welche Daten verarbeitet Hydro?</h2>
+      <p>Hydro verarbeitet die folgenden Daten <strong>nur lokal auf deinem Gerät</strong>, um die App-Funktionen bereitzustellen:</p>
+      <ul>
+        <li><strong>Trinkdaten:</strong> deine Einträge (Menge, Getränketyp, Zeitpunkt), Tagesziele, Verlauf und Statistiken.</li>
+        <li><strong>Profildaten:</strong> optional Name, Avatar, Alter, Größe, Gewicht, Geschlecht — ausschließlich zur Berechnung einer Trinkziel-Empfehlung.</li>
+        <li><strong>Gesundheitsdaten (Apple Health):</strong> wenn du es aktivierst, schreibt Hydro deine Wasser- und Koffeinaufnahme nach Apple Health und kann diese dort wieder löschen. Diese Daten verbleiben in Apple Health auf deinem Gerät.</li>
+        <li><strong>Standortdaten:</strong> wenn du die Wetter-Funktion aktivierst, wird dein ungefährer Standort <strong>einmal pro Tag</strong> verwendet, um die lokale Temperatur abzurufen und dein Ziel bei Hitze anzupassen.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Werden Daten an Dritte übertragen?</h2>
+      <p><strong>Nein.</strong> Hydro hat keinen eigenen Server. Deine Trink-, Profil-, Gesundheits- und Standortdaten werden nicht an den Entwickler und nicht an Dritte gesendet. Es findet kein Tracking, keine Analyse und keine Werbung statt.</p>
+      <p><strong>Einzige Ausnahme – Wetterabruf:</strong> Wenn du die Wetter-Funktion nutzt, werden deine ungefähren Koordinaten an den Wetterdienst <a href="https://open-meteo.com" target="_blank">Open-Meteo</a> gesendet. Es werden dabei keine personenbezogenen Kennungen übermittelt. Wenn du die Wetter-Funktion deaktivierst, findet keine Standortverarbeitung statt.</p>
+    </section>
+
+    <section>
+      <h2>3. Apple Health (HealthKit)</h2>
+      <p>Die Nutzung von Apple Health ist <strong>freiwillig</strong> und standardmäßig <strong>deaktiviert</strong>. Aktivierst du sie, schreibt Hydro deine Wasseraufnahme und ggf. Koffein nach Apple Health und löscht diese Einträge wieder, wenn du sie in der App rückgängig machst.</p>
+      <p>Hydro verwendet HealthKit-Daten <strong>ausschließlich</strong> zur Bereitstellung der Tracking-Funktionen — nicht für Werbung, Marketing oder Data-Mining. Du kannst den Zugriff jederzeit unter <em>Einstellungen → Datenschutz & Sicherheit → Health</em> widerrufen.</p>
+    </section>
+
+    <section>
+      <h2>4. Speicherung und Löschung</h2>
+      <p>Alle Daten liegen lokal auf deinem Gerät. Du kannst sie jederzeit über die App zurücksetzen oder löschen. Bei Deinstallation werden die App-Daten entfernt.</p>
+    </section>
+
+    <section>
+      <h2>5. Datenexport</h2>
+      <p>Hydro erlaubt dir, deine Daten als Backup-Datei zu exportieren. Diese Datei wird nur dort gespeichert oder geteilt, wohin <strong>du</strong> sie aktiv weitergibst. Wir erhalten davon nichts.</p>
+    </section>
+
+    <section>
+      <h2>6. Kinder</h2>
+      <p>Hydro richtet sich nicht gezielt an Kinder und sammelt wissentlich keine Daten von Kindern.</p>
+    </section>
+
+    <section>
+      <h2>7. Deine Rechte</h2>
+      <p>Da wir keine personenbezogenen Daten erheben oder speichern, liegen bei uns keine Daten über dich vor. Die Kontrolle über alle App-Daten liegt vollständig bei dir auf deinem Gerät.</p>
+    </section>
+
+    <section>
+      <h2>8. Kontakt</h2>
+      <p>York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+    </section>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="lang" id="lang-en">
+    <p class="meta">Last updated: June 2026 · Controller: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+
+    <div class="summary-box">
+      Hydro stores all your data <strong>exclusively on your device</strong>. There is <strong>no server</strong>, no user account, and no transfer of your hydration, health, or location data to us or any third party. We collect <strong>nothing</strong>.
+    </div>
+
+    <section>
+      <h2>1. What data does Hydro process?</h2>
+      <p>Hydro processes the following data <strong>locally on your device only</strong>:</p>
+      <ul>
+        <li><strong>Hydration data:</strong> your entries (amount, drink type, time), daily goals, history and statistics.</li>
+        <li><strong>Profile data:</strong> optionally name, avatar, age, height, weight, sex — used solely to calculate a suggested hydration goal.</li>
+        <li><strong>Health data (Apple Health):</strong> if enabled, Hydro writes your water and caffeine intake to Apple Health and can delete those entries. This data stays in Apple Health on your device.</li>
+        <li><strong>Location data:</strong> if the weather feature is enabled, your approximate location is used <strong>once per day</strong> to fetch the local temperature and adjust your goal in hot weather.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Is data shared with third parties?</h2>
+      <p><strong>No.</strong> Hydro has no server. Your hydration, profile, health, and location data are not sent to the developer or any third party. There is no tracking, analytics, or advertising.</p>
+      <p><strong>Sole exception – weather lookup:</strong> If you use the weather feature, your approximate coordinates are sent to <a href="https://open-meteo.com" target="_blank">Open-Meteo</a>. No personal identifiers are transmitted. If you disable the weather feature, no location processing takes place.</p>
+    </section>
+
+    <section>
+      <h2>3. Apple Health (HealthKit)</h2>
+      <p>Using Apple Health is <strong>optional</strong> and <strong>disabled by default</strong>. If enabled, Hydro writes your water and caffeine intake to Apple Health and deletes those entries when you undo or delete them in the app.</p>
+      <p>HealthKit data is used <strong>solely</strong> for tracking features — never for advertising, marketing, or data mining. You can revoke access at any time under <em>Settings → Privacy & Security → Health</em>.</p>
+    </section>
+
+    <section>
+      <h2>4. Storage and deletion</h2>
+      <p>All data is stored locally on your device. You can reset or delete it at any time via the app. Uninstalling Hydro removes the locally stored app data.</p>
+    </section>
+
+    <section>
+      <h2>5. Data export</h2>
+      <p>Hydro lets you export your data as a backup file. This file is only stored or shared where <strong>you</strong> actively send it. We receive nothing from it.</p>
+    </section>
+
+    <section>
+      <h2>6. Children</h2>
+      <p>Hydro is not directed at children and does not knowingly collect data from children.</p>
+    </section>
+
+    <section>
+      <h2>7. Your rights</h2>
+      <p>Because we do not collect or store personal data, we hold no data about you. You retain full control over all app data on your device.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+    </section>
+  </div>
+
+</main>
+
+<footer>Hydro · com.york.hydro · © 2026 York Schlichter</footer>
+
+<script>
+  function setLang(lang, btn) {
+    document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    btn.classList.add('active');
+    document.documentElement.lang = lang;
+  }
+</script>
+</body>
+</html>
