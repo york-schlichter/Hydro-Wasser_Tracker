@@ -131,114 +131,196 @@
 
   <!-- DEUTSCH -->
   <div class="lang active" id="lang-de">
-    <p class="meta">Stand: Juni 2026 · Verantwortlich: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
-
+    <p class="meta">Stand: Dezember 2026 (Hydro 3.6) · Verantwortlich: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+    <p>Diese Erklärung gilt für Hydro auf dem iPhone, der Apple Watch und Android. Wo sich die Systeme unterscheiden, steht es dabei.</p>
     <div class="summary-box">
-      Hydro speichert alle deine Daten <strong>ausschließlich lokal auf deinem Gerät</strong>. Es gibt <strong>keinen Server</strong>, kein Nutzerkonto und keine Übertragung deiner Trink-, Gesundheits- oder Standortdaten an uns oder an Dritte. Wir sammeln <strong>nichts</strong>.
+      Hydro hat <strong>keine Werbung, kein Tracking und keine Analyse</strong>. Deine Trink-, Profil- und Gesundheitsdaten bleiben <strong>auf deinem Gerät</strong>. Nur wenn du die freiwillige Freunde-Funktion nutzt, meldest du dich an (auf dem iPhone mit Apple, auf Android mit Google), und ein paar wenige Angaben (Name, Emoji, Kennung, an welchen Tagen du dein Ziel geschafft hast, dein Bestwert im Spiel der App, eure Herausforderungen) liegen auf einem Server von Google Firebase in Frankfurt, damit deine Freunde sie sehen können.
     </div>
-
     <section>
-      <h2>1. Welche Daten verarbeitet Hydro?</h2>
-      <p>Hydro verarbeitet die folgenden Daten <strong>nur lokal auf deinem Gerät</strong>, um die App-Funktionen bereitzustellen:</p>
+      <h2>1. Welche Daten verarbeitet Hydro auf deinem Gerät?</h2>
       <ul>
-        <li><strong>Trinkdaten:</strong> deine Einträge (Menge, Getränketyp, Zeitpunkt), Tagesziele, Verlauf und Statistiken.</li>
-        <li><strong>Profildaten:</strong> optional Name, Avatar, Alter, Größe, Gewicht, Geschlecht — ausschließlich zur Berechnung einer Trinkziel-Empfehlung.</li>
-        <li><strong>Gesundheitsdaten (Apple Health):</strong> wenn du es aktivierst, schreibt Hydro deine Wasser- und Koffeinaufnahme nach Apple Health und kann diese dort wieder löschen. Diese Daten verbleiben in Apple Health auf deinem Gerät.</li>
-        <li><strong>Standortdaten:</strong> wenn du die Wetter-Funktion aktivierst, wird dein ungefährer Standort <strong>einmal pro Tag</strong> verwendet, um die lokale Temperatur abzurufen und dein Ziel bei Hitze anzupassen.</li>
+        <li><strong>Trinkdaten:</strong> deine Einträge (Menge, Getränk, Zeitpunkt), Tagesziele, Verlauf, Statistiken, Erfolge, Perlen und Einstellungen.</li>
+        <li><strong>Profildaten:</strong> optional Name, Avatar, Geburtsdatum, Größe, Gewicht, Geschlecht – nur, um ein Trinkziel vorzuschlagen.</li>
+        <li><strong>Automatische Sicherungen:</strong> Hydro legt Kopien deines Datenstands in einem App-eigenen Ordner auf deinem Gerät ab (letzter Stand, je eine pro Tag der letzten Woche, vor Updates und vor dem Zurücksetzen). Sie verlassen dein Gerät nicht und werden mit der App gelöscht.</li>
+        <li><strong>Gutscheine:</strong> eingelöste Gutschein-Codes werden lokal vermerkt, damit ein Code nur einmal gilt.</li>
       </ul>
     </section>
-
     <section>
-      <h2>2. Werden Daten an Dritte übertragen?</h2>
-      <p><strong>Nein.</strong> Hydro hat keinen eigenen Server. Deine Trink-, Profil-, Gesundheits- und Standortdaten werden nicht an den Entwickler und nicht an Dritte gesendet. Es findet kein Tracking, keine Analyse und keine Werbung statt.</p>
-      <p><strong>Einzige Ausnahme – Wetterabruf:</strong> Wenn du die Wetter-Funktion nutzt, werden deine ungefähren Koordinaten an den Wetterdienst <a href="https://open-meteo.com" target="_blank">Open-Meteo</a> gesendet. Es werden dabei keine personenbezogenen Kennungen übermittelt. Wenn du die Wetter-Funktion deaktivierst, findet keine Standortverarbeitung statt.</p>
+      <h2>2. Gesundheitsdaten</h2>
+      <p>Die Anbindung ist <strong>freiwillig</strong> und standardmäßig <strong>aus</strong>. Auf dem iPhone heißt sie Apple Health (HealthKit), auf Android Health Connect. Je nachdem, was du einschaltest:</p>
+      <ul>
+        <li><strong>Schreiben:</strong> Hydro schreibt deine Wasser- und Koffeinaufnahme und löscht diese Einträge wieder, wenn du sie in der App löschst.</li>
+        <li><strong>Lesen:</strong> Hydro liest
+        <ul>
+          <li>seine <strong>eigenen</strong> Wasser-Einträge, wenn du unter „Sicherungen“ fehlende Tage zurückholst,</li>
+          <li>deine <strong>Aktivität</strong>, um dein Ziel an aktiven Tagen anzupassen: auf dem iPhone die aktive Energie, auf Android Aktivkalorien und, falls keine App sie liefert, Schritte oder zurückgelegte Strecke,</li>
+          <li>deine <strong>Schlafzeiten</strong>, wenn das Erinnerungsfenster sich nach deinem Schlaf richten soll.</li>
+        </ul>
+        </li>
+      </ul>
+      <p>Gesundheitsdaten werden <strong>nur</strong> für diese Funktionen verwendet, <strong>nie</strong> für Werbung, Marketing oder Data-Mining, und <strong>nie</strong> an uns oder Dritte übertragen – auch nicht über die Freunde-Funktion. Den Zugriff kannst du jederzeit widerrufen: auf dem iPhone unter „Datenschutz &amp; Sicherheit → Health“, auf Android in Health Connect unter „App-Berechtigungen“.</p>
     </section>
-
     <section>
-      <h2>3. Apple Health (HealthKit)</h2>
-      <p>Die Nutzung von Apple Health ist <strong>freiwillig</strong> und standardmäßig <strong>deaktiviert</strong>. Aktivierst du sie, schreibt Hydro deine Wasseraufnahme und ggf. Koffein nach Apple Health und löscht diese Einträge wieder, wenn du sie in der App rückgängig machst.</p>
-      <p>Hydro verwendet HealthKit-Daten <strong>ausschließlich</strong> zur Bereitstellung der Tracking-Funktionen — nicht für Werbung, Marketing oder Data-Mining. Du kannst den Zugriff jederzeit unter <em>Einstellungen → Datenschutz & Sicherheit → Health</em> widerrufen.</p>
+      <h2>3. Standort und Wetter</h2>
+      <p>Wenn du die Wetter-Funktion einschaltest, verwendet Hydro deinen <strong>ungefähren Standort</strong>, um</p>
+      <ul>
+        <li>bei <strong>Open-Meteo</strong> (<a href="https://open-meteo.com" target="_blank">open-meteo.com</a>) die Temperatur abzurufen und dein Ziel an heißen Tagen anzupassen,</li>
+        <li>bei <strong>Bright Sky</strong> (<a href="https://brightsky.dev" target="_blank">brightsky.dev</a>, Daten des Deutschen Wetterdienstes) amtliche Hitze- und Unwetterwarnungen abzurufen.</li>
+      </ul>
+      <p>Dabei werden nur auf rund einen Kilometer gerundete Koordinaten übermittelt, keine Kennung und kein Name. Ohne Wetter-Funktion findet keine Standortverarbeitung für das Wetter statt.</p>
+      <p><strong>Orte für Button-Sets:</strong> Gibst du einem Button-Set einen Ort, nutzt Hydro beim Festlegen deinen genauen Standort und schlägt die Adresse nach (auf dem iPhone über Apple, auf Android über den Geocoder des Systems, der dafür einen Dienst von Google nutzt). Beim Öffnen der App vergleicht Hydro deinen Standort <strong>auf dem Gerät</strong> mit den gespeicherten Orten. Im Hintergrund fragt Hydro den Standort nie ab.</p>
     </section>
-
     <section>
-      <h2>4. Speicherung und Löschung</h2>
-      <p>Alle Daten liegen lokal auf deinem Gerät. Du kannst sie jederzeit über die App zurücksetzen oder löschen. Bei Deinstallation werden die App-Daten entfernt.</p>
+      <h2>4. Freunde und Herausforderungen (Google Firebase)</h2>
+      <p>Die Freunde-Funktion ist <strong>freiwillig</strong> und funktioniert zwischen iPhone und Android. Seit Hydro 3.6 läuft sie über <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore, Cloud Functions und Firebase Cloud Messaging). Die Freunde-Daten liegen in der Region <strong>Frankfurt am Main (europe-west3)</strong>. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
+      <p><strong>Anmeldung.</strong> Zum Einrichten meldest du dich einmal an:</p>
+      <ul>
+        <li><strong>iPhone:</strong> mit „Mit Apple anmelden“. Hydro fragt dabei <strong>weder Namen noch E-Mail-Adresse</strong> ab; Firebase erhält von Apple nur eine anonyme Nutzerkennung.</li>
+        <li><strong>Android:</strong> mit „Mit Google anmelden“. Firebase Authentication speichert dabei die Kennung deines Google-Kontos und die Angaben, die Google mitliefert (E-Mail-Adresse, Name und Profilbild des Google-Kontos). Hydro zeigt diese Angaben <strong>niemandem</strong> und nutzt sie nicht; sichtbar ist nur, was du unten selbst wählst.</li>
+      </ul>
+      <p><strong>Was gespeichert wird:</strong></p>
+      <ul>
+        <li>deine selbst gewählte <strong>Kennung</strong> (z. B. @mira), dein <strong>Anzeigename</strong>, dein <strong>Emoji</strong> und ob du Hydro auf dem iPhone oder auf Android nutzt,</li>
+        <li>an welchen der <strong>letzten 14 Tage</strong> du dein Tagesziel geschafft hast – nur das Datum, keine Menge und kein Ziel,</li>
+        <li>ob du gerade eine <strong>Pause</strong> von Herausforderungen eingelegt hast,</li>
+        <li>deinen <strong>Bestwert und die höchste Stufe im Spiel, das in Hydro versteckt ist</strong> (für die Bestenliste unter Freunden),</li>
+        <li>Freundschaftsanfragen, Herausforderungen (Menge und, falls du einen schreibst, dein kurzer Zuruf), Antworten, Danksagungen und Blockierungen,</li>
+        <li>für Mitteilungen je Gerät ein <strong>Push-Token</strong> sowie Sprache und Tonfall deines Begleiters, damit die Mitteilung in deiner Sprache und deinem Ton ankommt. Zugestellt werden Mitteilungen über Firebase Cloud Messaging und auf dem iPhone weiter über Apples Push-Dienst.</li>
+      </ul>
+      <p>Sichtbar sind diese Angaben nur in Hydro und nur für Nutzer, die dich über deine Kennung finden oder mit dir befreundet sind. Deine Anmeldedaten bei Apple oder Google werden nicht angezeigt.</p>
+      <p><strong>Umzug von iCloud (iPhone).</strong> Bis Hydro 3.5 lagen die Freunde-Daten in Apples iCloud (CloudKit). Beim ersten Start von 3.6 bestätigst du den Umzug: Hydro übernimmt dann deine Kennung, deinen Namen, dein Emoji, deine Freundschaften, eure gemeinsamen Serien und deine Blockierungen nach Firebase. Dafür merkt sich der Server die anonyme iCloud-Kennung deines alten Freunde-Profils, damit Freunde, die später umziehen, wieder mit dir verbunden werden. Damit niemand in der Zwischenzeit deine Kennung belegt, haben wir die Kennungen aller bisherigen Freunde-Nutzer zusammen mit dieser anonymen iCloud-Kennung <strong>für sechs Monate reserviert</strong>; danach verfällt die Reservierung, und die Kennung wird wieder frei. Dein altes Freunde-Profil in iCloud bleibt mit einem Umzugsvermerk stehen, damit Freunde mit einer älteren Hydro-Version sehen, dass du umgezogen bist; es wird gelöscht, wenn du dein Freunde-Konto löschst.</p>
+      <p><strong>Melden.</strong> Meldest du einen Nutzer, öffnet Hydro eine vorbereitete E-Mail an uns. Was darin steht, siehst du vor dem Senden.</p>
+      <p><strong>Rechtsgrundlage</strong> ist Art. 6 Abs. 1 lit. b DSGVO: Ohne diese Angaben kann die Freunde-Funktion, die du nutzen möchtest, nicht funktionieren. Google verarbeitet die Daten als Auftragsverarbeiter nach den Datenverarbeitungsbedingungen von Firebase. Einzelne Dienste (insbesondere die Anmeldung) können Daten auch in den USA verarbeiten; Google ist dafür nach dem EU-US Data Privacy Framework zertifiziert und hat zusätzlich die Standardvertragsklauseln der EU-Kommission vereinbart. Es gelten außerdem die Datenschutzbestimmungen von Google und, für „Mit Apple anmelden“, von Apple.</p>
+      <p><strong>Löschen.</strong> Unter Freunde → Einstellungen kannst du dein Freunde-Konto jederzeit löschen. Hydro löscht dann sofort dein Profil, deine Kennung, deinen Fortschritt, deine Geräte und Push-Tokens, deine Freundschaften, Herausforderungen, Antworten, Danksagungen und Blockierungen sowie dein Anmeldekonto bei Firebase. Auf dem iPhone widerruft Hydro dabei auch die Anmeldung mit Apple und löscht dein altes Freunde-Profil in iCloud samt deinen dortigen Freundschaften, Zurufen, Antworten und Blockierungen. Ohne Löschung bleiben die Daten gespeichert, solange du die Freunde-Funktion nutzt.</p>
     </section>
-
     <section>
-      <h2>5. Datenexport</h2>
-      <p>Hydro erlaubt dir, deine Daten als Backup-Datei zu exportieren. Diese Datei wird nur dort gespeichert oder geteilt, wohin <strong>du</strong> sie aktiv weitergibst. Wir erhalten davon nichts.</p>
+      <h2>5. Bewertungen (Android)</h2>
+      <p>Auf Android bittet Hydro gelegentlich über die In-App-Bewertung von Google Play um eine Bewertung. Ob und wann der Dialog erscheint, entscheidet Google Play. Hydro erfährt dabei nichts über deine Bewertung.</p>
     </section>
-
     <section>
-      <h2>6. Kinder</h2>
+      <h2>6. Werden Daten an Dritte übertragen?</h2>
+      <p>Nur in den oben genannten Fällen: bei den Wetterabrufen, der Adresssuche für Button-Set-Orte und der freiwilligen Freunde-Funktion über Google Firebase. Deine Trink-, Profil- und Gesundheitsdaten werden nie übertragen. Es gibt kein Tracking, keine Analyse und keine Werbung, und wir verkaufen keine Daten.</p>
+    </section>
+    <section>
+      <h2>7. Datenexport</h2>
+      <p>Du kannst deine Daten als Datei exportieren. Sie landet nur dort, wohin <strong>du</strong> sie aktiv weitergibst (z. B. „Dateien“, AirDrop oder einen Speicherort auf Android).</p>
+    </section>
+    <section>
+      <h2>8. Speicherung und Löschung</h2>
+      <p>Alle lokalen Daten und die automatischen Sicherungen werden entfernt, wenn du Hydro löschst. In Apple Health oder Health Connect geschriebene Daten verwaltest du dort, Freunde-Daten wie unter 4. beschrieben.</p>
+    </section>
+    <section>
+      <h2>9. Kinder</h2>
       <p>Hydro richtet sich nicht gezielt an Kinder und sammelt wissentlich keine Daten von Kindern.</p>
     </section>
-
     <section>
-      <h2>7. Deine Rechte</h2>
-      <p>Da wir keine personenbezogenen Daten erheben oder speichern, liegen bei uns keine Daten über dich vor. Die Kontrolle über alle App-Daten liegt vollständig bei dir auf deinem Gerät.</p>
+      <h2>10. Deine Rechte</h2>
+      <p>Lokale Daten kontrollierst du vollständig selbst. Für die Freunde-Daten hast du nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch; die Löschung kannst du jederzeit selbst in der App auslösen. Für alles andere schreib uns an die unten genannte Adresse. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
     </section>
-
     <section>
-      <h2>8. Kontakt</h2>
+      <h2>11. Änderungen</h2>
+      <p>Wir können diese Datenschutzerklärung aktualisieren. Die jeweils aktuelle Fassung ist unter dieser Adresse abrufbar.</p>
+    </section>
+    <section>
+      <h2>12. Kontakt</h2>
       <p>York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
     </section>
   </div>
 
   <!-- ENGLISH -->
   <div class="lang" id="lang-en">
-    <p class="meta">Last updated: June 2026 · Controller: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
-
+    <p class="meta">Last updated: December 2026 (Hydro 3.6) · Controller: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+    <p>This policy covers Hydro on iPhone, Apple Watch and Android. Where the platforms differ, it says so.</p>
     <div class="summary-box">
-      Hydro stores all your data <strong>exclusively on your device</strong>. There is <strong>no server</strong>, no user account, and no transfer of your hydration, health, or location data to us or any third party. We collect <strong>nothing</strong>.
+      Hydro has <strong>no ads, no tracking and no analytics</strong>. Your hydration, profile and health data stay <strong>on your device</strong>. Only if you use the optional Friends feature do you sign in (with Apple on iPhone, with Google on Android), and a few details (name, emoji, handle, the days you reached your goal, your best score in the app's game, your challenges) are stored on a Google Firebase server in Frankfurt, so your friends can see them.
     </div>
-
     <section>
-      <h2>1. What data does Hydro process?</h2>
-      <p>Hydro processes the following data <strong>locally on your device only</strong>:</p>
+      <h2>1. What data does Hydro process on your device?</h2>
       <ul>
-        <li><strong>Hydration data:</strong> your entries (amount, drink type, time), daily goals, history and statistics.</li>
-        <li><strong>Profile data:</strong> optionally name, avatar, age, height, weight, sex — used solely to calculate a suggested hydration goal.</li>
-        <li><strong>Health data (Apple Health):</strong> if enabled, Hydro writes your water and caffeine intake to Apple Health and can delete those entries. This data stays in Apple Health on your device.</li>
-        <li><strong>Location data:</strong> if the weather feature is enabled, your approximate location is used <strong>once per day</strong> to fetch the local temperature and adjust your goal in hot weather.</li>
+        <li><strong>Hydration data:</strong> your entries (amount, drink, time), daily goals, history, statistics, achievements, pearls and settings.</li>
+        <li><strong>Profile data:</strong> optionally name, avatar, date of birth, height, weight, sex – only to suggest a hydration goal.</li>
+        <li><strong>Automatic backups:</strong> Hydro keeps copies of your data in an app-owned folder on your device (latest state, one per day for the past week, before updates and before a reset). They never leave your device and are deleted with the app.</li>
+        <li><strong>Vouchers:</strong> redeemed voucher codes are recorded locally so a code only works once.</li>
       </ul>
     </section>
-
     <section>
-      <h2>2. Is data shared with third parties?</h2>
-      <p><strong>No.</strong> Hydro has no server. Your hydration, profile, health, and location data are not sent to the developer or any third party. There is no tracking, analytics, or advertising.</p>
-      <p><strong>Sole exception – weather lookup:</strong> If you use the weather feature, your approximate coordinates are sent to <a href="https://open-meteo.com" target="_blank">Open-Meteo</a>. No personal identifiers are transmitted. If you disable the weather feature, no location processing takes place.</p>
+      <h2>2. Health data</h2>
+      <p>The connection is <strong>optional</strong> and <strong>off</strong> by default. On iPhone it is Apple Health (HealthKit), on Android Health Connect. Depending on what you enable:</p>
+      <ul>
+        <li><strong>Writing:</strong> Hydro writes your water and caffeine intake and deletes those entries when you delete them in the app.</li>
+        <li><strong>Reading:</strong> Hydro reads
+        <ul>
+          <li>its <strong>own</strong> water entries when you restore missing days under "Backups",</li>
+          <li>your <strong>activity</strong>, to adjust your goal on active days: on iPhone your active energy, on Android active calories and, if no app provides them, steps or distance,</li>
+          <li>your <strong>sleep times</strong>, if the reminder window should follow your sleep.</li>
+        </ul>
+        </li>
+      </ul>
+      <p>Health data is used <strong>only</strong> for these features, <strong>never</strong> for advertising, marketing or data mining, and <strong>never</strong> transferred to us or third parties – not through the Friends feature either. You can revoke access at any time: on iPhone under "Privacy &amp; Security → Health", on Android in Health Connect under "App permissions".</p>
     </section>
-
     <section>
-      <h2>3. Apple Health (HealthKit)</h2>
-      <p>Using Apple Health is <strong>optional</strong> and <strong>disabled by default</strong>. If enabled, Hydro writes your water and caffeine intake to Apple Health and deletes those entries when you undo or delete them in the app.</p>
-      <p>HealthKit data is used <strong>solely</strong> for tracking features — never for advertising, marketing, or data mining. You can revoke access at any time under <em>Settings → Privacy & Security → Health</em>.</p>
+      <h2>3. Location and weather</h2>
+      <p>If you turn on the weather feature, Hydro uses your <strong>approximate location</strong> to</p>
+      <ul>
+        <li>fetch the temperature from <strong>Open-Meteo</strong> (<a href="https://open-meteo.com" target="_blank">open-meteo.com</a>) and raise your goal on hot days,</li>
+        <li>fetch official heat and severe-weather warnings from <strong>Bright Sky</strong> (<a href="https://brightsky.dev" target="_blank">brightsky.dev</a>, data from the German Weather Service).</li>
+      </ul>
+      <p>Only coordinates rounded to about one kilometre are sent, no identifier and no name. Without the weather feature, no location data is processed for weather.</p>
+      <p><strong>Places for button sets:</strong> If you give a button set a place, Hydro uses your precise location when you set it and looks up the address (on iPhone via Apple, on Android via the system geocoder, which uses a Google service for this). When you open the app, Hydro compares your location with the saved places <strong>on your device</strong>. Hydro never requests your location in the background.</p>
     </section>
-
     <section>
-      <h2>4. Storage and deletion</h2>
-      <p>All data is stored locally on your device. You can reset or delete it at any time via the app. Uninstalling Hydro removes the locally stored app data.</p>
+      <h2>4. Friends and challenges (Google Firebase)</h2>
+      <p>The Friends feature is <strong>optional</strong> and works between iPhone and Android. Since Hydro 3.6 it runs on <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore, Cloud Functions and Firebase Cloud Messaging). Friends data is stored in the <strong>Frankfurt am Main region (europe-west3)</strong>. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland.</p>
+      <p><strong>Sign-in.</strong> To set it up, you sign in once:</p>
+      <ul>
+        <li><strong>iPhone:</strong> with "Sign in with Apple". Hydro asks for <strong>neither your name nor your email address</strong>; Firebase only receives an anonymous user identifier from Apple.</li>
+        <li><strong>Android:</strong> with "Sign in with Google". Firebase Authentication stores your Google account identifier and the details Google provides (the Google account's email address, name and profile picture). Hydro shows these to <strong>no one</strong> and does not use them; only what you choose below is visible.</li>
+      </ul>
+      <p><strong>What is stored:</strong></p>
+      <ul>
+        <li>your chosen <strong>handle</strong> (e.g. @mira), your <strong>display name</strong>, your <strong>emoji</strong> and whether you use Hydro on iPhone or Android,</li>
+        <li>on which of the <strong>last 14 days</strong> you reached your daily goal – only the date, no amount and no goal,</li>
+        <li>whether you are currently <strong>pausing</strong> challenges,</li>
+        <li>your <strong>best score and highest stage in the game hidden in Hydro</strong> (for the leaderboard among friends),</li>
+        <li>friend requests, challenges (amount and, if you write one, your short message), responses, thanks and blocks,</li>
+        <li>for notifications, a <strong>push token</strong> per device plus the language and tone of your companion, so notifications arrive in your language and tone. Notifications are delivered via Firebase Cloud Messaging and, on iPhone, onward via Apple's push service.</li>
+      </ul>
+      <p>These details are visible only within Hydro and only to users who find you by your handle or are friends with you. Your Apple or Google sign-in details are never shown.</p>
+      <p><strong>Moving from iCloud (iPhone).</strong> Up to Hydro 3.5, Friends data was stored in Apple's iCloud (CloudKit). When you first open 3.6, you confirm the move: Hydro then transfers your handle, name, emoji, friendships, shared streaks and blocks to Firebase. For this, the server keeps the anonymous iCloud identifier of your old Friends profile, so friends who move later are reconnected with you. So that no one takes your handle in the meantime, we have <strong>reserved the handles of all previous Friends users for six months</strong>, together with that anonymous iCloud identifier; after that the reservation expires and the handle becomes available again. Your old Friends profile in iCloud remains with a note that you have moved, so friends on an older version of Hydro can see it; it is deleted when you delete your Friends account.</p>
+      <p><strong>Reporting.</strong> If you report a user, Hydro opens a prepared email to us. You see its content before sending.</p>
+      <p><strong>Legal basis</strong> is Art. 6(1)(b) GDPR: without these details, the Friends feature you want to use cannot work. Google processes the data as a processor under the Firebase data processing terms. Some services (in particular sign-in) may also process data in the USA; Google is certified under the EU-US Data Privacy Framework for this and has additionally agreed to the European Commission's Standard Contractual Clauses. Google's privacy policy and, for "Sign in with Apple", Apple's privacy policy also apply.</p>
+      <p><strong>Deletion.</strong> Under Friends → Settings you can delete your Friends account at any time. Hydro then immediately deletes your profile, your handle, your progress, your devices and push tokens, your friendships, challenges, responses, thanks and blocks, and your Firebase sign-in account. On iPhone, Hydro also revokes Sign in with Apple and deletes your old Friends profile in iCloud, along with your friendships, nudges, responses and blocks stored there. Without deletion, the data is kept as long as you use the Friends feature.</p>
     </section>
-
     <section>
-      <h2>5. Data export</h2>
-      <p>Hydro lets you export your data as a backup file. This file is only stored or shared where <strong>you</strong> actively send it. We receive nothing from it.</p>
+      <h2>5. Ratings (Android)</h2>
+      <p>On Android, Hydro occasionally asks for a rating through Google Play's in-app review. Whether and when the dialog appears is decided by Google Play. Hydro learns nothing about your rating.</p>
     </section>
-
     <section>
-      <h2>6. Children</h2>
+      <h2>6. Is data transferred to third parties?</h2>
+      <p>Only in the cases above: the weather lookups, the address lookup for button-set places and the optional Friends feature via Google Firebase. Your hydration, profile and health data are never transferred. There is no tracking, no analytics and no advertising, and we don't sell any data.</p>
+    </section>
+    <section>
+      <h2>7. Data export</h2>
+      <p>You can export your data as a file. It only goes where <strong>you</strong> actively send it (e.g. "Files", AirDrop or a location on Android).</p>
+    </section>
+    <section>
+      <h2>8. Storage and deletion</h2>
+      <p>All local data and the automatic backups are removed when you delete Hydro. Data written to Apple Health or Health Connect is managed there; Friends data as described in section 4.</p>
+    </section>
+    <section>
+      <h2>9. Children</h2>
       <p>Hydro is not directed at children and does not knowingly collect data from children.</p>
     </section>
-
     <section>
-      <h2>7. Your rights</h2>
-      <p>Because we do not collect or store personal data, we hold no data about you. You retain full control over all app data on your device.</p>
+      <h2>10. Your rights</h2>
+      <p>You have full control over your local data. For Friends data, under the GDPR you have the right of access, rectification, erasure, restriction of processing, data portability and objection; you can trigger deletion yourself in the app at any time. For anything else, write to us at the address below. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
     </section>
-
     <section>
-      <h2>8. Contact</h2>
+      <h2>11. Changes</h2>
+      <p>We may update this privacy policy. The current version is always available at this address.</p>
+    </section>
+    <section>
+      <h2>12. Contact</h2>
       <p>York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
     </section>
   </div>
@@ -250,7 +332,7 @@
         Bei Fragen, Problemen oder Feedback zur App melde dich einfach per E-Mail — ich helfe gerne.
       </div>
       <p>📬 <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
-      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">Ich antworte in der Regel innerhalb weniger Tage. Bitte beschreibe dein Gerät (iPhone-Modell, iOS-Version) und das Problem so genau wie möglich.</p>
+      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">Ich antworte in der Regel innerhalb weniger Tage. Bitte beschreibe dein Gerät (Modell und System, z. B. iPhone 16 mit iOS 27 oder Pixel 9 mit Android 17) und das Problem so genau wie möglich.</p>
     </div>
 
     <!-- Support EN -->
@@ -260,7 +342,7 @@
         For questions, issues or feedback about the app, just reach out by email — happy to help.
       </div>
       <p>📬 <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
-      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">I usually respond within a few days. Please include your device model, iOS version, and a description of the issue.</p>
+      <p style="margin-top:0.8rem; font-size:0.9rem; color:var(--muted);">I usually respond within a few days. Please include your device model and system version (e.g. iPhone 16 with iOS 27 or Pixel 9 with Android 17) and a description of the issue.</p>
     </div>
 
 </main>
