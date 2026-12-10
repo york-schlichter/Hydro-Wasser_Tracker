@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydro – Freunde-Konto löschen / Delete Friends account</title>
+  <style>
+    :root {
+      --bg: #0b121f;
+      --surface: #131d2e;
+      --border: #1e2d42;
+      --text: #e8f4ff;
+      --muted: #7a9bb8;
+      --accent: #5dd5ff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: linear-gradient(135deg, #0b121f 0%, #0d1e35 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+    }
+    .logo {
+      font-size: 2.8rem;
+      margin-bottom: 0.4rem;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.3rem;
+    }
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1.2rem;
+    }
+    .lang-switch button {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-switch button.active,
+    .lang-switch button:hover {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .lang { display: none; }
+    .lang.active { display: block; }
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+    }
+    .summary-box strong { color: var(--accent); }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 0.8rem; color: #c8dff0; }
+    ul {
+      padding-left: 1.3rem;
+      margin-bottom: 0.8rem;
+    }
+    li { margin-bottom: 0.4rem; color: #c8dff0; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    ol { padding-left: 1.3rem; margin-bottom: 0.8rem; }
+    ol li { margin-bottom: 0.4rem; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">💧</div>
+  <h1>Hydro</h1>
+  <p>Freunde-Konto löschen · Delete Friends account</p>
+  <div class="lang-switch">
+    <button class="active" onclick="setLang('de', this)">Deutsch</button>
+    <button onclick="setLang('en', this)">English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- DEUTSCH -->
+  <div class="lang active" id="lang-de">
+    <p class="meta">Hydro – Wasser Tracker (iPhone und Android) · Entwickler: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+    <div class="summary-box">
+      Ein Konto gibt es in Hydro nur für die freiwillige <strong>Freunde-Funktion</strong>. Du kannst es jederzeit <strong>selbst in der App löschen</strong>. Hast du die App nicht mehr, schreib uns, und wir löschen es für dich.
+    </div>
+
+    <section>
+      <h2>In der App löschen</h2>
+      <ol>
+        <li>Öffne Hydro und tippe auf dem Startbildschirm oben auf den runden Freunde-Knopf.</li>
+        <li>Öffne das Menü oben rechts und wähle <strong>Einstellungen</strong>.</li>
+        <li>Tippe ganz unten auf <strong>Freunde-Funktion verlassen</strong> und bestätige mit <strong>Verlassen</strong>.</li>
+      </ol>
+      <p>Die Löschung passiert sofort.</p>
+    </section>
+
+    <section>
+      <h2>Ohne die App löschen</h2>
+      <p>Schreib eine E-Mail an <a href="mailto:hydro_trink_wasser@icloud.com?subject=Hydro%3A%20Freunde-Konto%20l%C3%B6schen">hydro_trink_wasser@icloud.com</a> mit dem Betreff „Freunde-Konto löschen“ und deiner <strong>Kennung</strong> (@name). Wenn du sie nicht mehr weißt, nenne deinen Anzeigenamen und ob du Hydro auf dem iPhone oder auf Android genutzt hast. Wir können zur Bestätigung nachfragen und löschen das Konto spätestens innerhalb von 30 Tagen.</p>
+    </section>
+
+    <section>
+      <h2>Was gelöscht wird</h2>
+      <ul>
+        <li>Dein Profil: Kennung, Anzeigename und Emoji</li>
+        <li>Dein Fortschritt: Tage mit erreichtem Ziel, Pause und dein Bestwert im Spiel</li>
+        <li>Deine Freundschaften, Anfragen und Blockierungen</li>
+        <li>Herausforderungen, Antworten und Danke, die du geschickt oder bekommen hast</li>
+        <li>Deine Geräte und Push-Tokens für Mitteilungen</li>
+        <li>Dein Anmeldekonto bei Google Firebase, mit allem, was die Anmeldung mit Apple oder Google dort abgelegt hat (auf Android auch E-Mail-Adresse, Name und Profilbild-Link deines Google-Kontos)</li>
+        <li>Auf dem iPhone außerdem dein altes Freunde-Profil in iCloud aus Hydro 3.5 und älter; die Anmeldung mit Apple wird widerrufen</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Was bleibt</h2>
+      <ul>
+        <li><strong>Deine Trinkdaten</strong> lagen nie auf unserem Server. Sie bleiben auf deinem Gerät, bis du Hydro löschst. Was Hydro in Apple Health oder Health Connect geschrieben hat, verwaltest du dort.</li>
+        <li><strong>Technische Protokolle</strong> des Servers können deine anonyme Nutzerkennung noch bis zu 30 Tage enthalten und werden dann automatisch gelöscht.</li>
+        <li>Mitteilungen, die deine Freunde schon bekommen haben, bleiben auf ihren Geräten, bis sie sie entfernen.</li>
+      </ul>
+      <p>Mehr dazu steht in der <a href="Datenschutz_Hydro.html">Datenschutzerklärung</a>.</p>
+    </section>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="lang" id="lang-en">
+    <p class="meta">Hydro – Water Tracker (iPhone and Android) · Developer: York Schlichter · <a href="mailto:hydro_trink_wasser@icloud.com">hydro_trink_wasser@icloud.com</a></p>
+    <div class="summary-box">
+      Hydro only has an account for the optional <strong>Friends feature</strong>. You can <strong>delete it yourself in the app</strong> at any time. If you no longer have the app, write to us and we will delete it for you.
+    </div>
+
+    <section>
+      <h2>Delete in the app</h2>
+      <ol>
+        <li>Open Hydro and tap the round Friends button at the top of the home screen.</li>
+        <li>Open the menu at the top right and choose <strong>Settings</strong>.</li>
+        <li>At the very bottom, tap <strong>Leave friends</strong> (Android) or <strong>Leave the friends feature</strong> (iPhone) and confirm with <strong>Leave</strong>.</li>
+      </ol>
+      <p>Deletion happens immediately.</p>
+    </section>
+
+    <section>
+      <h2>Delete without the app</h2>
+      <p>Send an email to <a href="mailto:hydro_trink_wasser@icloud.com?subject=Hydro%3A%20Delete%20Friends%20account">hydro_trink_wasser@icloud.com</a> with the subject “Delete Friends account” and your <strong>handle</strong> (@name). If you no longer remember it, tell us your display name and whether you used Hydro on iPhone or Android. We may ask you to confirm, and we delete the account within 30 days at the latest.</p>
+    </section>
+
+    <section>
+      <h2>What is deleted</h2>
+      <ul>
+        <li>Your profile: handle, display name and emoji</li>
+        <li>Your progress: days you reached your goal, pause, and your best score in the game</li>
+        <li>Your friendships, requests and blocks</li>
+        <li>Challenges, responses and thank-yous you sent or received</li>
+        <li>Your devices and push tokens for notifications</li>
+        <li>Your Google Firebase sign-in account, with everything Sign in with Apple or Google stored there (on Android also the email address, name and profile picture link of your Google account)</li>
+        <li>On iPhone, also your old Friends profile in iCloud from Hydro 3.5 and earlier; Sign in with Apple is revoked</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What is kept</h2>
+      <ul>
+        <li><strong>Your hydration data</strong> was never on our server. It stays on your device until you delete Hydro. Data Hydro wrote to Apple Health or Health Connect is managed there.</li>
+        <li><strong>Technical server logs</strong> may contain your anonymous user ID for up to 30 days and are then deleted automatically.</li>
+        <li>Notifications your friends have already received stay on their devices until they remove them.</li>
+      </ul>
+      <p>More details are in the <a href="Datenschutz_Hydro.html">privacy policy</a>.</p>
+    </section>
+  </div>
+
+</main>
+
+<footer>Hydro – Wasser Tracker · com.app.hydro.york · © 2026 York Schlichter</footer>
+
+<script>
+  function setLang(lang, btn) {
+    document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    btn.classList.add('active');
+    document.documentElement.lang = lang;
+  }
+</script>
+</body>
+</html>
